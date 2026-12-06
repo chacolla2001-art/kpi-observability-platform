@@ -3,12 +3,12 @@
 {% block content %}
 <div class="admin-layout">
   <aside class="admin-sidebar">
-    <div class="sidebar-header">⚙ Admin Panel</div>
+    <div class="sidebar-header">Admin Panel</div>
     <nav class="sidebar-nav">
-      <a href="/admin" class="sidebar-link active">📊 Dashboard</a>
-      <a href="/admin/users" class="sidebar-link">👥 Users</a>
-      <a href="/admin/sources" class="sidebar-link">🔗 Sources</a>
-      <a href="/admin/metrics" class="sidebar-link">📈 Metrics</a>
+      <a href="/admin" class="sidebar-link active">Dashboard</a>
+      <a href="/admin/users" class="sidebar-link">Users</a>
+      <a href="/admin/sources" class="sidebar-link">Sources</a>
+      <a href="/admin/metrics" class="sidebar-link">Metrics</a>
     </nav>
     <div class="sidebar-footer">
       <a href="/" class="sidebar-link">← Back to App</a>
@@ -18,22 +18,22 @@
     <h1>Admin Dashboard</h1>
     <div class="kpi-grid">
       <div class="kpi-card">
-        <div class="kpi-icon">👥</div>
+        <div class="kpi-icon"></div>
         <div class="kpi-value">{{ total_users }}</div>
         <div class="kpi-label">Users</div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-icon">🔗</div>
+        <div class="kpi-icon"></div>
         <div class="kpi-value">{{ total_sources }}</div>
         <div class="kpi-label">Data Sources</div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-icon">📈</div>
+        <div class="kpi-icon"></div>
         <div class="kpi-value">{{ total_metrics }}</div>
         <div class="kpi-label">Metric Records</div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-icon">📊</div>
+        <div class="kpi-icon"></div>
         <div class="kpi-value">{{ total_kpis }}</div>
         <div class="kpi-label">Unique KPIs</div>
       </div>

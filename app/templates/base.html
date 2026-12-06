@@ -10,11 +10,11 @@
 <body>
   {% if session.get('user_id') %}
   <nav class="navbar">
-    <span class="logo">📊 KPI Observatory</span>
+    <span class="logo">KPI Observatory</span>
     <div class="nav-links">
       <a href="/" class="nav-link">Dashboard</a>
       {% if session.get('user_role') == 'admin' %}
-      <a href="/admin" class="nav-link admin-link">⚙ Admin</a>
+      <a href="/admin" class="nav-link admin-link">Admin</a>
       {% endif %}
     </div>
     <div class="nav-actions">

@@ -3,12 +3,12 @@
 {% block content %}
 <div class="admin-layout">
   <aside class="admin-sidebar">
-    <div class="sidebar-header">⚙ Admin Panel</div>
+    <div class="sidebar-header">Admin Panel</div>
     <nav class="sidebar-nav">
-      <a href="/admin" class="sidebar-link">📊 Dashboard</a>
-      <a href="/admin/users" class="sidebar-link active">👥 Users</a>
-      <a href="/admin/sources" class="sidebar-link">🔗 Sources</a>
-      <a href="/admin/metrics" class="sidebar-link">📈 Metrics</a>
+      <a href="/admin" class="sidebar-link">Dashboard</a>
+      <a href="/admin/users" class="sidebar-link active">Users</a>
+      <a href="/admin/sources" class="sidebar-link">Sources</a>
+      <a href="/admin/metrics" class="sidebar-link">Metrics</a>
     </nav>
     <div class="sidebar-footer">
       <a href="/" class="sidebar-link">← Back to App</a>
@@ -49,7 +49,7 @@
             <td>{{ user.last_login.strftime('%b %d, %Y %H:%M') if user.last_login else 'Never' }}</td>
             <td>
               <form method="POST" action="/admin/users/{{ user.id }}/delete" style="display:inline" onsubmit="return confirm('Delete this user?')">
-                <button type="submit" class="btn-delete">🗑</button>
+                <button type="submit" class="btn-delete"></button>
               </form>
             </td>
           </tr>
